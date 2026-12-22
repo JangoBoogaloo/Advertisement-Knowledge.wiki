@@ -16,3 +16,7 @@ Average Revenue Per Daily Active User
 ARPDAU is related to IMPDAU but is looked at in terms of dollars vs. impressions. ARPDAU accounts for all your monetization strategies (Ad rev, in-app purchases, subscriptions, etc.) and is a KPI used to measure how well all your monetization strategies are working on a daily basis. Essentially ARPDAU tells you how much money your active users are generating by using your mobile app or game every single day.
 
 ## Ad Yield
+* eCPM
+* ARPDAU
+* Fill Rate
+* Show Rate / Frequency
