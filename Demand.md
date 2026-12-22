@@ -1,0 +1,5 @@
+# Ad Creative Strategy & Pre-production
+* [Foreplay](https://www.foreplay.co/?utm_source=Google&utm_medium=Search+Ads&utm_campaign=+ADC+%7C+Search+%7C+Brand+%7C+Big+5&utm_id=20797897420&utm_term=paid+brand+keywords&utm_content=Core&tw_source=google&tw_adid=707771012532&tw_campaign=20797897420&tw_kwdid=kwd-11415750&gad_source=1&gad_campaignid=20797897420&gbraid=0AAAAABZx-3qWwmZjk-1R5POC0GteHGPd0&gclid=Cj0KCQiA3KjZBhDWARIsAKJESt-ElZnWPurCCnVkxcZRKGkmL4t0YPAL-g-huiB7KcBQ_MMijrI-3CgaAuDPEALw_wcB)
+
+# Post-Launch Analysis
+* [Motion](https://motionapp.com/?utm_term=motion&utm_campaign=Search+-+US/CA+-+Signup&utm_source=adwords&utm_medium=ppc&utm_id=24039583885&hsa_acc=9716846172&hsa_cam=24039583885&hsa_grp=199109923675&hsa_ad=816959464029&hsa_src=g&hsa_tgt=kwd-13503826&hsa_kw=motion&hsa_mt=e&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=24039583885&gbraid=0AAAAABejHTDVGRXz5VeYvdY9oyyYOSRhy&gclid=Cj0KCQiA3KjZBhDWARIsAKJESt_6ofKj-LP3jchGk1OfGJikFG9_vb7_X4DvIlorIko8EG0Ps3wjNK8aAmMyEALw_wcB)
